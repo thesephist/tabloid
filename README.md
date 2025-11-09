@@ -87,6 +87,16 @@ The interpreter uses a tree-walk evaluator on the syntax tree to execute a progr
 
 Please don't.
 
+## Running programs locally
+
+If you just can't resist, there's a tiny CLI runner in `run-tabloid.js` that executes Tabloid source files with Node.js. Point it at any `.tabloid` file (see `examples/` for the Fibonacci and Mandelbrot demos we added) and it'll shout the output just like the website does.
+
+```
+node run-tabloid.js examples/fib.tabloid
+```
+
+The script wires `YOU WON'T WANT TO MISS` to stdout (always uppercased with a trailing `!`) and `LATEST NEWS ON` to a blocking stdin prompt, so you can pipe input or type it interactively.
+
 ## Limitations
 
 Tabloid's syntax has some (soft) limitations for now, because I had ~8 hours to finish it. Here are some of them:
