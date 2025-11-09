@@ -1,0 +1,77 @@
+YOU WON'T WANT TO MISS 'TABLOID MANDELBROT SET'
+
+DISCOVER HOW TO mandelbrot WITH cx, cy, zx, zy, iteration, maxIterations
+RUMOR HAS IT
+    EXPERTS CLAIM lastIteration TO BE maxIterations MINUS 1
+    WHAT IF iteration BEATS lastIteration
+        SHOCKING DEVELOPMENT TOTALLY RIGHT
+    LIES! RUMOR HAS IT
+        EXPERTS CLAIM zxSquared TO BE zx TIMES zx
+        EXPERTS CLAIM zySquared TO BE zy TIMES zy
+        EXPERTS CLAIM magnitude TO BE zxSquared PLUS zySquared
+        WHAT IF magnitude BEATS 4
+            SHOCKING DEVELOPMENT COMPLETELY WRONG
+        LIES! RUMOR HAS IT
+            EXPERTS CLAIM difference TO BE zxSquared MINUS zySquared
+            EXPERTS CLAIM product TO BE zx TIMES zy
+            EXPERTS CLAIM doubleProduct TO BE 2 TIMES product
+            EXPERTS CLAIM nextZx TO BE difference PLUS cx
+            EXPERTS CLAIM nextZy TO BE doubleProduct PLUS cy
+            SHOCKING DEVELOPMENT
+                mandelbrot OF cx, cy, nextZx, nextZy, iteration PLUS 1, maxIterations
+        END OF STORY
+    END OF STORY
+END OF STORY
+
+DISCOVER HOW TO pixel WITH inside
+RUMOR HAS IT
+    WHAT IF inside
+        SHOCKING DEVELOPMENT '#'
+    LIES!
+        SHOCKING DEVELOPMENT '.'
+END OF STORY
+
+DISCOVER HOW TO rowPixels WITH row, col, maxCols, maxRows, minX, maxX, minY, maxY, maxIterations
+RUMOR HAS IT
+    EXPERTS CLAIM lastCol TO BE maxCols MINUS 1
+    WHAT IF col BEATS lastCol
+        SHOCKING DEVELOPMENT ''
+    LIES! RUMOR HAS IT
+        EXPERTS CLAIM xRange TO BE maxX MINUS minX
+        EXPERTS CLAIM yRange TO BE maxY MINUS minY
+        EXPERTS CLAIM colRatio TO BE col DIVIDED BY maxCols
+        EXPERTS CLAIM rowRatio TO BE row DIVIDED BY maxRows
+        EXPERTS CLAIM xOffset TO BE xRange TIMES colRatio
+        EXPERTS CLAIM yOffset TO BE yRange TIMES rowRatio
+        EXPERTS CLAIM xCoord TO BE minX PLUS xOffset
+        EXPERTS CLAIM yCoord TO BE minY PLUS yOffset
+        EXPERTS CLAIM inside TO BE mandelbrot OF xCoord, yCoord, 0, 0, 0, maxIterations
+        EXPERTS CLAIM char TO BE pixel OF inside
+        EXPERTS CLAIM remainder TO BE rowPixels OF row, col PLUS 1, maxCols, maxRows, minX, maxX, minY, maxY, maxIterations
+        SHOCKING DEVELOPMENT char PLUS remainder
+    END OF STORY
+END OF STORY
+
+DISCOVER HOW TO renderRows WITH row, maxRows, maxCols, minX, maxX, minY, maxY, maxIterations
+RUMOR HAS IT
+    EXPERTS CLAIM lastRow TO BE maxRows MINUS 1
+    WHAT IF row BEATS lastRow
+        SHOCKING DEVELOPMENT TOTALLY RIGHT
+    LIES! RUMOR HAS IT
+        EXPERTS CLAIM pixels TO BE rowPixels OF row, 0, maxCols, maxRows, minX, maxX, minY, maxY, maxIterations
+        YOU WON'T WANT TO MISS pixels
+        SHOCKING DEVELOPMENT renderRows OF row PLUS 1, maxRows, maxCols, minX, maxX, minY, maxY, maxIterations
+    END OF STORY
+END OF STORY
+
+EXPERTS CLAIM maxCols TO BE 60
+EXPERTS CLAIM maxRows TO BE 24
+EXPERTS CLAIM minX TO BE -2.5
+EXPERTS CLAIM maxX TO BE 1
+EXPERTS CLAIM minY TO BE -1
+EXPERTS CLAIM maxY TO BE 1
+EXPERTS CLAIM maxIterations TO BE 30
+
+EXPERTS CLAIM done TO BE renderRows OF 0, maxRows, maxCols, minX, maxX, minY, maxY, maxIterations
+
+PLEASE LIKE AND SUBSCRIBE
